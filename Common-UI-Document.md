@@ -17,6 +17,7 @@
 | TextAlpha | Float | 0f - 1f |
 | FrameAlpha | Float | 0f - 1f |
 | IsButton | Boolean | - |
+| UsableButton | Boolean | - |
 
 ### Methods
 | name | parameters | returns | comments |
