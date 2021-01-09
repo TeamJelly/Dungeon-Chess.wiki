@@ -1,6 +1,6 @@
 ## Common Text UI
 
-### Size
+### CommonData.Size
 | name | width | height|
 | ---- | ----- | ----- |
 | XS | 180 | 90 |
@@ -26,5 +26,5 @@
 | HideFrame  | - | - | FameAlpha → min |
 | ShowText  | - | - | TextAlpha → max |
 | HideText  | - | - | TextAlpha → min |
-| ActiveButton  | - | - | 버튼 기능 활성화 |
+| EnableButton  | - | - | 버튼 기능 활성화 |
 | DisableButton  | - | - | 버튼 기능 비활성화 |
