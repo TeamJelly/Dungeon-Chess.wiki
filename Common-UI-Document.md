@@ -17,16 +17,16 @@
 | Text  | string  | - |
 | Size  | CommonData.Size | XL, S, M, L, XL |
 | TextAlpha | Float | 0f - 1f |
-| ImageAlpha | Float | 0f - 1f |
+| FrameAlpha | Float | 0f - 1f |
 | IsButton | Boolean | - |
 
 ### Methods
-| name | parameters | returns |
-| ---- | ---- | -------- |
-| ChangeSize | CommonData.Size size | - |
-| ShowFrame  | - | - |
-| HideFrame  | - | - |
-| ShowText  | - | - |
-| HideText  | - | - |
-| ActiveButton  | - | - |
-| DisableButton  | - | - |
+| name | parameters | returns | comments |
+| ---- | ---- | -------- | -------- | 
+| ChangeSize | CommonData.Size size | - | - |
+| ShowFrame  | - | - | FrameAlpha → max |
+| HideFrame  | - | - | FameAlpha → min |
+| ShowText  | - | - | TextAlpha → max |
+| HideText  | - | - | TextAlpha → min |
+| ActiveButton  | - | - | 버튼 기능 활성화 |
+| DisableButton  | - | - | 버튼 기능 비활성화 |
