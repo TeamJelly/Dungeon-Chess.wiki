@@ -28,3 +28,14 @@
 | HideText  | - | - | TextAlpha → min |
 | EnableButton  | - | - | 버튼 기능 활성화 |
 | DisableButton  | - | - | 버튼 기능 비활성화 |
+
+## Common Image UI
+
+### CommonData.Size
+| name | width | height| comments |
+| ---- | ----- | ----- | -------- |
+| XS | 80 | 80 | 아이템, 스킬 |
+| S  | 180 | 180 | 아바타 |
+| M  | 600 | 300 | 가로가 긴 이미지 |
+| L  | 300 | 600 | 세로가 긴 이미지 |
+| XL | screensize | screensize | Full Illust |
