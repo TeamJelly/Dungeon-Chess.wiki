@@ -57,7 +57,7 @@
 | ChangeSize | CommonData.Size size | - | - |
 | ShowImage  | - | - | ImageAlpha → max |
 | HideImage  | - | - | ImageAlpha → min |
-| ShowText  | - | - | TextAlpha → max |
-| HideText  | - | - | TextAlpha → min |
+| ShowText  | - | - | Text enabled |
+| HideText  | - | - | Text disabled |
 | EnableButton  | - | - | 버튼 기능 활성화 |
 | DisableButton  | - | - | 버튼 기능 비활성화 |
