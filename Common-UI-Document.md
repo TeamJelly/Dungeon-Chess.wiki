@@ -1,5 +1,3 @@
-# Common UI Document
-
 ## Common Text UI
 
 ### Size
